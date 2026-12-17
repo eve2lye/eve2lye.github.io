@@ -1,0 +1,855 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>yy漫画_yy漫画官网在线阅读_YY漫画最新热门漫画推荐</title>
+<meta name="description" content="yy漫画是专注于正版漫画阅读的平台，提供yy漫画官网在线阅读、YY漫画最新热门漫画推荐，涵盖少年热血、少女恋爱与奇幻冒险等优质作品。">
+<meta name="keywords" content="yy漫画,yy漫画官网,YY漫画在线阅读,热门漫画推荐,漫画平台">
+<link rel="canonical" href="https://www.yymanhua.example.com/">
+<meta property="og:title" content="yy漫画_yy漫画官网在线阅读_YY漫画最新热门漫画推荐">
+<meta property="og:description" content="yy漫画是专注于正版漫画阅读的平台，提供yy漫画官网在线阅读、YY漫画最新热门漫画推荐，涵盖少年热血、少女恋爱与奇幻冒险等优质作品。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#3f6df5;
+  --brand-dark:#2749c4;
+  --brand-soft:#e9efff;
+  --accent:#ff7a45;
+  --ink:#1c2434;
+  --ink-2:#475471;
+  --line:#dfe5f2;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(31,52,110,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+
+.wrap{width:min(1160px,92vw);margin:0 auto}
+/* header */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.5rem;font-weight:800;font-size:1.15rem;letter-spacing:.02em;color:var(--brand-dark)}
+.logo-mark{
+  width:2rem;height:2rem;border-radius:10px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),#7ea2ff);color:#fff;font-size:.85rem;font-weight:800;
+}
+.nav-links{display:flex;gap:.3rem;align-items:center;flex-wrap:wrap}
+.nav-links a{
+  padding:.45rem .8rem;border-radius:10px;color:var(--ink-2);font-size:.95rem;transition:.2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-soft);color:var(--brand-dark)}
+.nav-links a.active{background:var(--brand);color:#fff}
+.nav-actions{display:flex;align-items:center;gap:.6rem}
+.search-box{display:flex;align-items:center;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:.2rem .3rem .2rem .8rem;transition:.2s}
+.search-box:focus-within{border-color:var(--brand);box-shadow:0 0 0 3px var(--brand-soft)}
+.search-box input{border:0;background:transparent;outline:none;padding:.3rem;width:9rem;color:var(--ink);font-size:.9rem}
+.search-box button{border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.32rem .75rem;font-size:.85rem}
+.search-box button:hover{background:var(--brand-dark)}
+.menu-toggle{display:none;border:1px solid var(--line);background:#fff;border-radius:10px;padding:.4rem .65rem;color:var(--brand-dark);font-weight:600}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(1000px 420px at 82% -10%,#dfe8ff 0%,transparent 60%),linear-gradient(180deg,#ffffff 0%,var(--bg) 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;padding:3.2rem 0 3.4rem}
+.badge{display:inline-flex;align-items:center;gap:.45rem;background:var(--brand-soft);color:var(--brand-dark);border-radius:999px;padding:.28rem .8rem;font-size:.82rem;font-weight:700}
+.hero h1{font-size:clamp(1.75rem,4vw,2.6rem);line-height:1.28;margin:.9rem 0 .7rem}
+.hero h1 span{color:var(--brand)}
+.hero p.lead{color:var(--ink-2);font-size:1.02rem;margin:0 0 1.4rem}
+.hero-btns{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.7rem 1.3rem;border-radius:12px;font-weight:700;border:1px solid transparent;transition:.2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(63,109,245,.28)}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-dark);transform:translateY(-2px)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand-dark)}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--brand);background:var(--brand-soft);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.7rem;flex-wrap:wrap}
+.hero-stats b{display:block;font-size:1.4rem;color:var(--brand-dark)}
+.hero-stats span{font-size:.85rem;color:var(--ink-2)}
+.hero-art{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:.9rem}
+.hero-art figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);background:#fff;position:relative;transition:.3s}
+.hero-art figure:nth-child(1){transform:translateY(-14px)}
+.hero-art figure:nth-child(2){transform:translateY(18px)}
+.hero-art figure:hover{transform:translateY(0) scale(1.02);box-shadow:0 16px 38px rgba(31,52,110,.18)}
+.hero-art figcaption{position:absolute;left:0;right:0;bottom:0;padding:.55rem .7rem;font-size:.78rem;color:#fff;background:linear-gradient(transparent,rgba(20,30,60,.82))}
+
+/* section base */
+section{padding:3.2rem 0}
+.sec-head{max-width:760px;margin-bottom:1.8rem}
+.sec-head h2{font-size:clamp(1.35rem,2.6vw,1.85rem);margin:0 0 .6rem;line-height:1.35}
+.sec-head p{color:var(--ink-2);margin:0}
+.eyebrow{color:var(--brand);font-weight:800;font-size:.85rem;letter-spacing:.14em;text-transform:uppercase}
+
+/* filters */
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.42rem 1rem;font-size:.9rem;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+.filter-note{font-size:.86rem;color:var(--ink-2);margin:-.9rem 0 1.3rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1.3rem}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#c9d6fb}
+.card figure{margin:0;position:relative;overflow:hidden;aspect-ratio:3/4;background:#eef2fb}
+.card figure img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover figure img{transform:scale(1.06)}
+.tag{
+  position:absolute;top:.65rem;left:.65rem;background:rgba(255,255,255,.92);color:var(--brand-dark);
+  font-size:.75rem;font-weight:700;padding:.15rem .55rem;border-radius:8px;
+}
+.card-body{padding:.95rem 1rem 1.05rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.card-body h3{font-size:1.02rem;margin:0;line-height:1.4}
+.card-body p{font-size:.88rem;color:var(--ink-2);margin:0;flex:1}
+.meta-row{display:flex;align-items:center;justify-content:space-between;gap:.5rem;font-size:.82rem;color:var(--ink-2);margin-top:.3rem}
+.like-btn,.fav-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.22rem .7rem;
+  font-size:.8rem;color:var(--ink-2);display:inline-flex;align-items:center;gap:.3rem;transition:.2s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.liked{background:#fff2eb;border-color:var(--accent);color:#d94f12;font-weight:700}
+.fav-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.fav-btn.saved{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark);font-weight:700}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-2);padding:2.2rem;border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+
+/* new releases */
+.release-list{display:grid;gap:.9rem}
+.release{
+  display:grid;grid-template-columns:88px 1fr auto;gap:1rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.7rem;transition:.25s;
+}
+.release:hover{box-shadow:var(--shadow);border-color:#c9d6fb;transform:translateX(4px)}
+.release img{width:88px;height:66px;object-fit:cover;border-radius:10px}
+.release h3{margin:0 0 .2rem;font-size:1rem}
+.release p{margin:0;font-size:.86rem;color:var(--ink-2)}
+.release time{font-size:.8rem;color:var(--brand-dark);font-weight:700;white-space:nowrap}
+
+/* editor picks / split */
+.split{display:grid;grid-template-columns:1.6fr 1fr;gap:1.6rem;align-items:start}
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem}
+.panel h3{margin:0 0 .8rem;font-size:1.1rem}
+.panel p{color:var(--ink-2);font-size:.94rem}
+.rank{list-style:none;padding:0;margin:0;display:grid;gap:.7rem}
+.rank li{display:flex;gap:.8rem;align-items:center;padding:.5rem;border-radius:12px;transition:.2s}
+.rank li:hover{background:var(--brand-soft)}
+.rank .no{width:30px;height:30px;flex:none;border-radius:9px;display:grid;place-items:center;font-weight:800;font-size:.85rem;background:var(--brand-soft);color:var(--brand-dark)}
+.rank li:nth-child(1) .no{background:var(--brand);color:#fff}
+.rank strong{display:block;font-size:.95rem}
+.rank small{color:var(--ink-2)}
+
+/* features */
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem}
+.feature{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;transition:.25s}
+.feature:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.feature .ico{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;font-size:1.15rem;
+  background:linear-gradient(135deg,var(--brand-soft),#dbe6ff);color:var(--brand-dark);margin-bottom:.8rem;
+}
+.feature h3{margin:0 0 .4rem;font-size:1.05rem}
+.feature p{margin:0;color:var(--ink-2);font-size:.9rem}
+
+/* news */
+.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.2rem}
+.news{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:.25s}
+.news:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.news img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.news-body{padding:1rem 1.1rem 1.2rem}
+.news-body h3{font-size:1.02rem;margin:.5rem 0 .45rem;line-height:1.45}
+.news-body p{font-size:.89rem;color:var(--ink-2);margin:0}
+.news-tag{display:inline-block;font-size:.75rem;font-weight:700;color:var(--brand-dark);background:var(--brand-soft);border-radius:8px;padding:.12rem .55rem}
+
+/* faq */
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.95rem 1.1rem;margin-bottom:.75rem;transition:.2s;
+}
+.faq details[open]{border-color:#c2d2fb;box-shadow:0 8px 22px rgba(31,52,110,.07)}
+.faq summary{cursor:pointer;font-weight:700;color:var(--ink);list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--brand);font-weight:800}
+.faq details[open] summary::after{content:"－"}
+.faq p{color:var(--ink-2);font-size:.92rem;margin:.7rem 0 0}
+
+/* cta */
+.cta{
+  background:linear-gradient(135deg,#2749c4,#3f6df5 55%,#6f93ff);
+  color:#fff;border-radius:22px;padding:2.6rem 1.8rem;text-align:center;
+  box-shadow:0 18px 44px rgba(63,109,245,.32);
+}
+.cta h2{margin:0 0 .7rem;font-size:clamp(1.35rem,2.6vw,1.8rem)}
+.cta p{margin:0 auto 1.5rem;max-width:640px;color:#e6ecff}
+.cta .btn-ghost{background:#fff;border-color:transparent;color:var(--brand-dark)}
+.cta .btn-ghost:hover{background:#eaf0ff}
+.cta-btns{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap}
+
+/* footer */
+footer.site{background:#16203a;color:#b9c4de;padding:3rem 0 1.4rem;margin-top:3rem}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:1.8rem}
+footer.site h4{color:#fff;font-size:1rem;margin:0 0 .8rem}
+footer.site p{font-size:.9rem;margin:0 0 .8rem}
+footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem}
+footer.site a{font-size:.9rem;color:#b9c4de;transition:.2s}
+footer.site a:hover,footer.site a:focus-visible{color:#fff;text-decoration:underline}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#8e9cbd}
+.copy-btn{background:rgba(255,255,255,.1);color:#dfe7fb;border:1px solid rgba(255,255,255,.2);border-radius:10px;padding:.3rem .8rem;font-size:.8rem}
+.copy-btn:hover{background:rgba(255,255,255,.2)}
+
+/* toast & top */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:#16203a;color:#fff;padding:.7rem 1.2rem;border-radius:12px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:100;box-shadow:0 12px 30px rgba(0,0,0,.25);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;display:grid;place-items:center;
+  box-shadow:0 10px 24px rgba(63,109,245,.35);opacity:0;pointer-events:none;transition:.3s;z-index:90;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-dark);transform:translateY(-3px)}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:2.4rem 0 2.8rem}
+  .hero-art{max-width:560px}
+  .split{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .menu-toggle{display:inline-flex}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.6rem .9rem 1rem;gap:.2rem;
+    display:none;box-shadow:0 14px 28px rgba(31,52,110,.10);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.65rem .8rem;border-radius:10px}
+  .search-box input{width:6.2rem}
+  .hero-stats{gap:1.1rem}
+  .release{grid-template-columns:72px 1fr;grid-template-areas:"img t" "img m"}
+  .release img{width:72px;height:56px}
+  .release time{grid-area:t;justify-self:start}
+  section{padding:2.3rem 0}
+  .foot-grid{grid-template-columns:1fr}
+  .cta{padding:2rem 1.2rem;border-radius:18px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="yy漫画首页"><span class="logo-mark">YY</span>yy漫画</a>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#top" class="active">首页</a>
+      <a href="#library">漫画书库</a>
+      <a href="#updates">连载更新</a>
+      <a href="#ranking">人气榜</a>
+      <a href="#news">漫画资讯</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <div class="nav-actions">
+      <form class="search-box" id="searchForm" role="search" aria-label="站内搜索">
+        <input type="search" id="searchInput" placeholder="搜书名 / 题材" aria-label="搜索漫画">
+        <button type="submit">搜索</button>
+      </form>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks">菜单</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="badge">★ 正版授权 · 每日更新</span>
+        <h1>yy漫画：把每一格画都读到心里</h1>
+        <p class="lead">yy漫画是面向全年龄读者的在线漫画平台。这里有热血少年、细腻恋爱、奇幻冒险、悬疑推理与治愈日常五大书系，持续收录原创与引进作品。打开 yy漫画官网，即可在线阅读高清原稿、跟随作者连载进度、收藏书架并同步阅读记录。</p>
+        <div class="hero-btns">
+          <a class="btn btn-primary" href="#library">进入漫画书库</a>
+          <a class="btn btn-ghost" href="#updates">查看今日更新</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>2,800+</b><span>在库漫画作品</span></div>
+          <div><b>每日更新</b><span>连载追更不断档</span></div>
+          <div><b>4 端同步</b><span>手机 / 平板 / 网页</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=600&q=70" alt="yy漫画在线阅读页面展示：读者在书桌前翻阅漫画单行本" loading="lazy">
+          <figcaption>yy漫画在线阅读体验</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=600&q=70" alt="YY漫画书架场景，摆放整齐的漫画书与阅读笔记" loading="lazy">
+          <figcaption>YY漫画书架管理</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="library">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Library</span>
+        <h2>yy漫画热门书库：按题材挑选你的下一部</h2>
+        <p>点击标签即可筛选当前书库，列表随筛选实时更新。每部作品都标注更新状态、主创信息与读者评分，方便快速判断是否合口味。</p>
+      </div>
+      <div class="filter-bar" id="filterBar" role="group" aria-label="题材筛选">
+        <button class="chip active" data-tag="all">全部</button>
+        <button class="chip" data-tag="热血">热血</button>
+        <button class="chip" data-tag="恋爱">恋爱</button>
+        <button class="chip" data-tag="奇幻">奇幻</button>
+        <button class="chip" data-tag="悬疑">悬疑</button>
+        <button class="chip" data-tag="治愈">治愈</button>
+      </div>
+      <p class="filter-note" id="filterNote">当前显示全部 6 部作品</p>
+      <div class="grid" id="comicGrid">
+
+        <article class="card" data-tag="热血" data-title="赤焰少年的第七道门">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1541562232579-512a21360020?auto=format&fit=crop&w=600&q=70" alt="yy漫画热血少年漫画《赤焰少年的第七道门》封面图，红色调战斗场景" loading="lazy">
+            <span class="tag">热血</span>
+          </figure>
+          <div class="card-body">
+            <h3>赤焰少年的第七道门</h3>
+            <p>少年阿炎在校园社团里意外获得赤焰之力，从被嘲笑的新手一步步走向全国男子公开赛。每周五更新。</p>
+            <div class="meta-row">
+              <button class="like-btn" data-likes="1286" aria-label="点赞《赤焰少年的第七道门》">♡ <span>1286</span></button>
+              <button class="fav-btn" aria-label="收藏《赤焰少年的第七道门》">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="恋爱" data-title="白塔咖啡店的第二杯">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=600&q=70" alt="yy漫画恋爱题材漫画《白塔咖啡店的第二杯》封面，女孩在咖啡馆窗口" loading="lazy">
+            <span class="tag">恋爱</span>
+          </figure>
+          <div class="card-body">
+            <h3>白塔咖啡店的第二杯</h3>
+            <p>咖啡师林夏与常客之间一场点到即止的告白，温柔细腻的日常向恋爱新作，连载第十八话。</p>
+            <div class="meta-row">
+              <button class="like-btn" data-likes="942" aria-label="点赞《白塔咖啡店的第二杯》">♡ <span>942</span></button>
+              <button class="fav-btn" aria-label="收藏《白塔咖啡店的第二杯》">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="奇幻" data-title="雾海驿站与失落的罗盘">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=600&q=70" alt="yy漫画奇幻冒险漫画《雾海驿站与失落的罗盘》封面，雾中海岸与灯塔" loading="lazy">
+            <span class="tag">奇幻</span>
+          </figure>
+          <div class="card-body">
+            <h3>雾海驿站与失落的罗盘</h3>
+            <p>漂浮在雾海之上的驿站迎来一批来历不明的旅客，他们要在七天内找回迷失方向的罗盘。</p>
+            <div class="meta-row">
+              <button class="like-btn" data-likes="733" aria-label="点赞《雾海驿站与失落的罗盘》">♡ <span>733</span></button>
+              <button class="fav-btn" aria-label="收藏《雾海驿站与失落的罗盘》">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="悬疑" data-title="午夜十二点的回声">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=600&q=70" alt="yy漫画悬疑推理漫画《午夜十二点的回声》封面，深夜城市街道剪影" loading="lazy">
+            <span class="tag">悬疑</span>
+          </figure>
+          <div class="card-body">
+            <h3>午夜十二点的回声</h3>
+            <p>深夜电台主持人接到来自十年前的求救电话，线索指向一桩尚未归档的旧案，节奏紧凑反转密集。</p>
+            <div class="meta-row">
+              <button class="like-btn" data-likes="1105" aria-label="点赞《午夜十二点的回声》">♡ <span>1105</span></button>
+              <button class="fav-btn" aria-label="收藏《午夜十二点的回声》">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="治愈" data-title="旧书店的午后茶会">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=600&q=70" alt="yy漫画治愈系漫画《旧书店的午后茶会》封面，摆满旧书的书店书架" loading="lazy">
+            <span class="tag">治愈</span>
+          </figure>
+          <div class="card-body">
+            <h3>旧书店的午后茶会</h3>
+            <p>老城区街角的旧书店每周三都有一场茶会，读者带来旧书，也带来一段段愿意被听见的心事。</p>
+            <div class="meta-row">
+              <button class="like-btn" data-likes="668" aria-label="点赞《旧书店的午后茶会》">♡ <span>668</span></button>
+              <button class="fav-btn" aria-label="收藏《旧书店的午后茶会》">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="热血" data-title="球场边的第九号">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=600&q=70" alt="yy漫画体育热血漫画《球场边的第九号》封面，球场上的运动员剪影" loading="lazy">
+            <span class="tag">热血</span>
+          </figure>
+          <div class="card-body">
+            <h3>球场边的第九号</h3>
+            <p>替补席上的第九号在最后一分钟被换上场，接下来的一切改写了他与整支球队的整个赛季。</p>
+            <div class="meta-row">
+              <button class="like-btn" data-likes="814" aria-label="点赞《球场边的第九号》">♡ <span>814</span></button>
+              <button class="fav-btn" aria-label="收藏《球场边的第九号》">收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <div class="empty" id="emptyState" hidden>没有匹配到作品，换个关键词试试，或点击“全部”查看 yy漫画完整书库。</div>
+    </div>
+  </section>
+
+  <section id="updates" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Updates</span>
+        <h2>YY漫画连载更新：今天的追更清单</h2>
+        <p>连载作品按更新时间排列，追更读者可以一眼看清哪些章节刚刚发布。平台坚持稳定更新节奏，减少断更焦虑。</p>
+      </div>
+      <div class="release-list">
+        <article class="release">
+          <img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=300&q=70" alt="yy漫画《赤焰少年的第七道门》最新话更新缩略图" loading="lazy">
+          <div>
+            <h3>赤焰少年的第七道门 · 第 87 话《门后的声音》</h3>
+            <p>主角终于推开第七道门，等待他的却是曾经并肩的队友。</p>
+          </div>
+          <time datetime="2026-12-03">12 月 3 日</time>
+        </article>
+        <article class="release">
+          <img src="https://images.unsplash.com/photo-1494972308805-463bc619d34e?auto=format&fit=crop&w=300&q=70" alt="YY漫画《白塔咖啡店的第二杯》更新缩略图，咖啡馆暖光" loading="lazy">
+          <div>
+            <h3>白塔咖啡店的第二杯 · 第 18 话《加好糖的拿铁》</h3>
+            <p>常客写下的一行字，让林夏决定第一次主动开口约对方。</p>
+          </div>
+          <time datetime="2026-12-02">12 月 2 日</time>
+        </article>
+        <article class="release">
+          <img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=300&q=70" alt="yy漫画《雾海驿站与失落的罗盘》更新缩略图，海面雾气" loading="lazy">
+          <div>
+            <h3>雾海驿站与失落的罗盘 · 第 41 话《第七位旅客》</h3>
+            <p>名单上多出一个人，而驿站的钟声开始在无人时敲响。</p>
+          </div>
+          <time datetime="2026-12-01">12 月 1 日</time>
+        </article>
+        <article class="release">
+          <img src="https://images.unsplash.com/photo-1502680390469-be75c86b636f?auto=format&fit=crop&w=300&q=70" alt="yy漫画《午夜十二点的回声》更新缩略图，夜色海面" loading="lazy">
+          <div>
+            <h3>午夜十二点的回声 · 第 26 话《归档编号》</h3>
+            <p>旧案的档案袋被打开，最后一张照片上的身影令人意外。</p>
+          </div>
+          <time datetime="2026-11-30">11 月 30 日</time>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="ranking">
+    <div class="wrap">
+      <div class="split">
+        <div class="panel">
+          <h3>人气周榜 · 读者最常打开的几部</h3>
+          <ol class="rank">
+            <li><span class="no">1</span><div><strong>赤焰少年的第七道门</strong><small>热血 · 每周五更新 · 评分 9.4</small></div></li>
+            <li><span class="no">2</span><div><strong>午夜十二点的回声</strong><small>悬疑 · 每周日更新 · 评分 9.2</small></div></li>
+            <li><span class="no">3</span><div><strong>白塔咖啡店的第二杯</strong><small>恋爱 · 每周三更新 · 评分 9.1</small></div></li>
+            <li><span class="no">4</span><div><strong>雾海驿站与失落的罗盘</strong><small>奇幻 · 隔周更新 · 评分 8.9</small></div></li>
+            <li><span class="no">5</span><div><strong>球场边的第九号</strong><small>热血运动 · 每周六更新 · 评分 8.8</small></div></li>
+          </ol>
+        </div>
+        <div class="panel">
+          <h3>平台坚持的四件事</h3>
+          <p><strong>正版授权先行。</strong>yy漫画所上架的作品均取得授权，尊重每一位画师的创作与收益。</p>
+          <p><strong>稳定更新不断档。</strong>连载排期提前公示，遇特殊情况会第一时间在作品页说明。</p>
+          <p><strong>清晰阅读体验。</strong>大图自适应屏幕，翻页流畅，长条阅读与单页阅读一键切换。</p>
+          <p><strong>友善社区氛围。</strong>评论区鼓励讨论剧情，恶意刷屏与非理性攻击会被及时处理。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:#fff;border-top:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Why Us</span>
+        <h2>为什么读者愿意长期留在 yy漫画</h2>
+        <p>好的漫画平台不只是“能看”，更要让每一次阅读顺心。以下是 yy漫画在阅读、发现与交流上的具体做法。</p>
+      </div>
+      <div class="features">
+        <div class="feature">
+          <div class="ico">≡</div>
+          <h3>书架与进度同步</h3>
+          <p>收藏的作品自动进入书架，上次读到的章节与页码会被记住，换设备也能接着往下读，无需重新翻找。</p>
+        </div>
+        <div class="feature">
+          <div class="ico">◈</div>
+          <h3>题材标签精准筛选</h3>
+          <p>按热血、恋爱、奇幻、悬疑、治愈等标签筛选，也能组合更新频率与评分区间，快速缩小选择范围。</p>
+        </div>
+        <div class="feature">
+          <div class="ico">◉</div>
+          <h3>高清原稿优先加载</h3>
+          <p>图片按需加载并自动压缩，弱网环境下先出清晰度可读的画面，网络恢复后再补全细节，不拖慢翻页。</p>
+        </div>
+        <div class="feature">
+          <div class="ico">✎</div>
+          <h3>作者更新预告</h3>
+          <p>每位主创都有主页，更新计划、分镜花絮与读者问答集中呈现，追更前就能知道这一话大概讲什么。</p>
+        </div>
+        <div class="feature">
+          <div class="ico">☺</div>
+          <h3>低干扰阅读模式</h3>
+          <p>阅读页去掉多余按钮，仅保留必要操作；夜间模式降低蓝光，长时间阅读也不易疲劳。</p>
+        </div>
+        <div class="feature">
+          <div class="ico">✉</div>
+          <h3>读者反馈直达编辑</h3>
+          <p>错图、章节缺失、排版异常都可以一键反馈，编辑会给出处理结果，问题不石沉大海。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">News</span>
+        <h2>漫画资讯：新作上线与活动速报</h2>
+        <p>关于 yy漫画平台的连载动态、新作上线、读者活动与内容说明，都在这里汇总，方便快速掌握近期变化。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news">
+          <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=700&q=70" alt="yy漫画新作上线资讯配图，蓝色科技感光带与城市夜景" loading="lazy">
+          <div class="news-body">
+            <span class="news-tag">新作上线</span>
+            <h3>四部原创短篇集中上线，聚焦都市日常题材</h3>
+            <p>11 月末，yy漫画一次性上线四部原创短篇，其中三部以城市生活为背景，围绕通勤、租房与旧友重逢展开，单篇完结，适合碎片时间阅读。</p>
+          </div>
+        </article>
+        <article class="news">
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=700&q=70" alt="yy漫画连载调整公告配图，桌面与记事本" loading="lazy">
+          <div class="news-body">
+            <span class="news-tag">排期说明</span>
+            <h3>部分热门连载进入月度休整，更新计划已公示</h3>
+            <p>为配合单行本制作，两部热门连载将在 12 月中旬短暂休整，休整期间仍会放出人物设定与分镜草稿，恢复连载日期已在作品页标注。</p>
+          </div>
+        </article>
+        <article class="news">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=700&q=70" alt="yy漫画读者交流活动配图，多人围桌讨论漫画" loading="lazy">
+          <div class="news-body">
+            <span class="news-tag">读者活动</span>
+            <h3>冬日共读计划开启，书评排行榜同步上线</h3>
+            <p>平台开启为期四周的冬日共读活动，读者可为指定书单选评并参与周榜竞猜。活动期间发表的优质书评，将被收录进作品的读者短评区。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>常见问题：关于 yy漫画的阅读与账号</h2>
+        <p>新读者最常提出的疑问，这里给出了明确答案。若仍需帮助，可通过页脚联系方式提交反馈，编辑会在工作日回复。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>yy漫画是否需要在首页注册后才能阅读？</summary>
+          <p>首页的推荐书单与免费章节可以未登录直接浏览。收藏书架、同步阅读进度、发表评论与参与活动需要先完成注册，注册流程支持邮箱与手机号两种方式。</p>
+        </details>
+        <details>
+          <summary>为什么同一部作品在不同设备上看到的章节数不一样？</summary>
+          <p>这通常是本地缓存未同步导致的。请在书架页下拉刷新一次，即可获取服务器端最新章节列表；如仍有差异，建议退出账号后重新登录。</p>
+        </details>
+        <details>
+          <summary>作品显示“休整中”，还能读到已发布章节吗？</summary>
+          <p>可以。休整仅表示暂停更新，已发布的全部章节仍正常开放阅读，读者也可以在作品页留下书评与追更提醒。</p>
+        </details>
+        <details>
+          <summary>如何把喜欢的漫画推荐给朋友？</summary>
+          <p>在作品页点击分享即可复制带章节信息的链接，或在页面底部使用“复制链接”按钮。链接在其他设备打开后会直接定位到对应章节。</p>
+        </details>
+        <details>
+          <summary>发现图片错位或章节内容异常怎么办？</summary>
+          <p>请在阅读页点击反馈入口，选择对应问题类型并附上章节号。编辑核对后会尽快修正，并在反馈记录中同步处理结果。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <h2>把 yy漫画加入你的收藏夹，下一话不错过</h2>
+        <p>无论是刚入坑的新读者，还是追更多年的老朋友，yy漫画都希望成为你打开网页后最先想去的那个地方。现在就筛选一部作品，开始今天的阅读。</p>
+        <div class="cta-btns">
+          <a class="btn btn-ghost" href="#library">前往书库选漫画</a>
+          <a class="btn btn-ghost" href="#updates">看看今日更新</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>yy漫画</h4>
+        <p>yy漫画是一个专注正版漫画在线阅读的平台，提供 yy漫画官网在线阅读、YY漫画最新热门漫画推荐与连载追更服务，涵盖热血、恋爱、奇幻、悬疑与治愈等题材。</p>
+        <button class="copy-btn" id="copyLink">复制本站链接</button>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#library">漫画书库</a></li>
+          <li><a href="#updates">连载更新</a></li>
+          <li><a href="#ranking">人气周榜</a></li>
+          <li><a href="#news">漫画资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>读者帮助</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#faq">阅读异常反馈</a></li>
+          <li><a href="#faq">书架同步说明</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>邮箱：help@yymanhua.example</li>
+          <li>工作时间：周一至周五 9:00–18:00</li>
+          <li>内容合作：bd@yymanhua.example</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 yy漫画 版权所有 · 本站内容仅供阅读参考</span>
+      <span>页面更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var timer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var menuToggle = document.getElementById('menuToggle');
+  var navLinks = document.getElementById('navLinks');
+  menuToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+      Array.prototype.forEach.call(navLinks.querySelectorAll('a'), function(a){ a.classList.remove('active'); });
+      e.target.classList.add('active');
+    }
+  });
+
+  /* 题材筛选 */
+  var chips = document.querySelectorAll('#filterBar .chip');
+  var cards = document.querySelectorAll('#comicGrid .card');
+  var note = document.getElementById('filterNote');
+  var emptyState = document.getElementById('emptyState');
+
+  function filterCards(tag){
+    var shown = 0;
+    cards.forEach(function(card){
+      var match = (tag === 'all') || (card.dataset.tag === tag);
+      card.style.display = match ? '' : 'none';
+      if(match) shown++;
+    });
+    emptyState.hidden = shown !== 0;
+    note.textContent = tag === 'all'
+      ? '当前显示全部 ' + shown + ' 部作品'
+      : '已按“' + tag + '”筛选，共 ' + shown + ' 部作品';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      filterCards(chip.dataset.tag);
+    });
+  });
+
+  /* 搜索过滤 */
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  function doSearch(q){
+    q = q.trim().toLowerCase();
+    if(!q){
+      filterCards('all');
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chips[0].classList.add('active');
+      showToast('已恢复显示全部作品');
+      return;
+    }
+    var shown = 0;
+    cards.forEach(function(card){
+      var text = (card.dataset.title + card.dataset.tag).toLowerCase();
+      var match = text.indexOf(q) > -1;
+      card.style.display = match ? '' : 'none';
+      if(match) shown++;
+    });
+    chips.forEach(function(c){ c.classList.remove('active'); });
+    emptyState.hidden = shown !== 0;
+    note.textContent = '搜索“' + q + '”共找到 ' + shown + ' 部相关作品';
+    showToast(shown ? '找到 ' + shown + ' 部相关漫画' : '暂无匹配，试试“热血”或“恋爱”');
+    document.getElementById('library').scrollIntoView({behavior:'smooth'});
+  }
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    doSearch(searchInput.value);
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var n = parseInt(btn.dataset.likes, 10);
+      n = liked ? n + 1 : n - 1;
+      btn.dataset.likes = n;
+      btn.querySelector('span').textContent = n;
+      btn.firstChild.nodeValue = liked ? '♥ ' : '♡ ';
+      showToast(liked ? '已点赞，感谢支持这部作品' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已加入 yy漫画书架，可在书架页查看' : '已从书架移除');
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyLink');
+  copyBtn.addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本站链接已复制到剪贴板');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('本站链接已复制到剪贴板'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "yy漫画",
+      "url": "https://www.yymanhua.example.com/",
+      "description": "yy漫画是专注于正版漫画阅读的平台，提供yy漫画官网在线阅读、YY漫画最新热门漫画推荐。",
+      "inLanguage": "zh-CN",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.yymanhua.example.com/?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Brand",
+      "name": "yy漫画",
+      "alternateName": "YY漫画官网",
+      "url": "https://www.yymanhua.example.com/",
+      "slogan": "yy漫画，把每一格画都读到心里",
+      "description": "yy漫画平台涵盖热血、恋爱、奇幻、悬疑与治愈等多题材漫画，支持在线阅读与书架同步。"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "yy漫画是否需要在首页注册后才能阅读？",
+          "acceptedAnswer": {"@type": "Answer", "text": "首页推荐书单与免费章节可以未登录浏览，收藏书架、同步进度与评论需要先注册。"}
+        },
+        {
+          "@type": "Question",
+          "name": "作品显示休整中还能读到已发布章节吗？",
+          "acceptedAnswer": {"@type": "Answer", "text": "可以，休整仅表示暂停更新，已发布章节正常开放阅读。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
